@@ -1,6 +1,7 @@
 h2. Preping Fontforge
 
 Font forge by default will ignore tables it does not know. When working with Graphite fonts, it is necessary to change this behaviour. 
+
 You can make fontforge not do that by setting File/Preferences/Open Font/Preserve Tables to Glat,Gloc,Silf,Feat
 
-if you then don't change glyphids or attachment point positions, the Graphite tables will still work fine.
+If you then don't change glyphids or attachment point positions, the Graphite tables will still work fine.
