@@ -1,3 +1,10 @@
 h2. Exporting glyphs
 
-<pre><code>fontforge -lang=ff -c 'Open(); SelectWorthOutputting(); foreach Export("svg"); endloop;' font.ttf </code></pre>
+h3. SVG
+
+<pre><code>fontforge -lang=ff -c 'Open("fontname.ttf"); SelectWorthOutputting(); foreach Export("svg"); endloop;'</code></pre>
+
+h3. EPS
+
+
+<pre><code>fontforge -lang=ff -c 'Open("fontname.ttf"); SelectWorthOutputting(); foreach Export("eps"); endloop;'</code></pre>
