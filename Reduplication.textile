@@ -1,0 +1,15 @@
+Certain vowels/finals can be doubled to express a reduplication. The characters that can double in this way are:
+
+* sat (the virama) U+103A
+* final vowel i U+102E
+* final am U+1036
+* final ai U+109D
+
+Examples:
+
+|_. Glyph |_. Codepoints |
+| ကတ််  |<U+1000 U+1010 U+103A U+103A> |
+| ကီ​ီ |<U+1000 U+102E U+102E> |
+| ကံံ |<U+1000 U+1036 U+1036> |
+| ကႝ​ႝ |<U+1000 U+109D U+109D> |
+
