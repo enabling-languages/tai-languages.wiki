@@ -11,6 +11,6 @@ Examples:
 | ကတ််  |<U+1000 U+1010 U+103A U+103A> |
 | ကီ​ီ |<U+1000 U+102E U+102E> |
 | ကံံ |<U+1000 U+1036 U+1036> |
-| ကႝ​ႝ |<U+1000 U+109D U+109D> |
+| ကႝႝ |<U+1000 U+109D U+109D> |
 
-See issue #4 
+See "issue #4":https://github.com/andjc/aiton-unicode/issues/4
