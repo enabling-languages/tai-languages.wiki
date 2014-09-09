@@ -10,8 +10,8 @@ Examples:
 
 |_. Glyph |_. Codepoints |
 |<html><span lang="aio"> ကတ််  </span></html>|<U+1000 U+1010 U+103A U+103A> |
-| ကီ​ီ |<U+1000 U+102E U+102E> |
-| ကံံ |<U+1000 U+1036 U+1036> |
-| ကႝႝ |<U+1000 U+109D U+109D> |
+|<html><span lang="aio"> ကီ​ီ  </span></html>|<U+1000 U+102E U+102E> |
+|<html><span lang="aio"> ကံံ  </span></html>|<U+1000 U+1036 U+1036> |
+|<html><span lang="aio"> ကႝႝ </span></html>|<U+1000 U+109D U+109D> |
 
 See "issue #4":https://github.com/andjc/aiton-unicode/issues/4
