@@ -1,7 +1,5 @@
 ```bash
-> cd sfd/
-> sfd2ap AitonUni.sfd AitonUni.xml
-> cd ../graphite/
-> make_gdl -a ../sfd/AitonUni.xml -i Aiton_Behaviour.gdl -p 1 ../AitonUni.ttf Aiton_Unicode.gdl
-> grcompiler -w3521 Aiton_Unicode.gdl ../AitonUni.ttf ../AitonUni.gr.ttf
+> sfd2ap sfd/AitonUni.src.sfd sfd/AitonUni.src.xml
+> make_gdl -a sfd/AitonUni.src.xml -i graphite/Aiton_Behaviour.gdl -p 1 ttf/AitonUni.src.ttf graphite/Aiton_Unicode.gdl
+> grcompiler -w3521 graphite/Aiton_Unicode.gdl ttf/AitonUni.src.ttf ttf/AitonUni.gr.ttf
 ```
