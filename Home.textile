@@ -3,6 +3,7 @@ h2. Tasks
 # Finish the work on Opentype and Graphite support in Stephen's fonts, merging the fonts into a single font.
 # Investigate font, glyph and character requirements for manuscripts to incorporate into a second, updated version of the font
 # Document the requirements of keyboard layouts for each language. Characters needed (including punctuation), and behaviours needed (e.g typing e-vowel before consonant, etc). And whether any constraints are needed.
+# Create TECkit mapping files to convert data from legacy fonts to Unicode.
 
 h2. Development notes
 
