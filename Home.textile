@@ -1,6 +1,6 @@
 h2. Tasks
 
-- finish the work on Opentype and Graphite support in Stephen's fonts, merging the fonts into a single font.
+# finish the work on Opentype and Graphite support in Stephen's fonts, merging the fonts into a single font.
 - investigate font, glyph and character requirements for manuscripts to incorporate into a second, updated version of the fonts
 - Document the requirements of keyboard layouts for each language. Characters needed (including punctuation), and behaviours needed (e.g typing e-vowel before consonant, etc). And whether any constraints are needed.
 
