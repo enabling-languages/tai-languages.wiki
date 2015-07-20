@@ -32,7 +32,7 @@ Title: language_name (language_code)
 
 ## Rendering issues
 
-## Locale?
+## Locale
 
 ## Collation
 
