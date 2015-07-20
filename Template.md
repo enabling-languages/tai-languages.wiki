@@ -1,4 +1,4 @@
-Title: [language_name] ([language_code]) 
+Title: language_name (language_code) 
 
 # Character requirements
 
